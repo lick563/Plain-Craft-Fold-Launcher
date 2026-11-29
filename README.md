@@ -2,7 +2,8 @@
     <img width="75" src="/FCL/src/main/res/drawable/img_app.png"></img>
 </div>
 
-<h1 align="center">Fold Craft Launcher</h1>
+<h1 align="center">Plain Craft Fold Launcher</h1>
+
 
 <div align="center">
 
